@@ -5,7 +5,7 @@ metadata:
   description: "Rust CLI converting EPUBs into a single YAML-headed Markdown file with per-chapter byte/line offsets for LLM agents."
   annotations:
     backstage.io/techdocs-ref: dir:.
-    prime-radiant.com/repo-map-rev: "7f47fd923c45f4cadbdc4ee2ab92d5bb81e1b8b2"
+    prime-radiant.com/repo-map-rev: "f4d9940f46db8c2471797ddead38035705950d81"
   tags: [rust, epub, markdown, cli, llm, ai-agents]
 spec:
   type: tool

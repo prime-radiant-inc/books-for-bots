@@ -13,7 +13,7 @@ books-for-bots is a Rust CLI that converts an EPUB into a single GFM Markdown fi
 - External: — (local EPUB input, no network services)
 
 ## Runtime & data
-- Runs: CLI (Rust binary)
+- Runs: CLI (Rust binary; tag-triggered GitHub Actions release builds prebuilt binaries for 6 platforms)
 - Data in: EPUB files
 - Data out: single YAML-headed GFM Markdown file plus extracted images
 
